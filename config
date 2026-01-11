@@ -1,0 +1,12 @@
+confirm-close-surface = false
+
+# Terminal navigation
+
+keybind = super+u=scroll_page_fractional:-0.5
+keybind = super+d=scroll_page_fractional:0.5
+
+# Splits
+
+keybind = global:cmd+j=toggle_quick_terminal
+quick-terminal-position = bottom
+quick-terminal-animation-duration = 0
